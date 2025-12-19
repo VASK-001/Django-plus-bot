@@ -1,0 +1,56 @@
+/.venv/
+# Секреты и конфигурация окружения
+.env
+.env.local
+*.env
+
+# Виртуальная среда Python
+venv/
+.env/
+ENV/
+
+# Файлы настроек IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Файл БД SQLite (только для локальной разработки, не для продакшена)
+*.sqlite3
+*.db
+db.sqlite3
+
+# Потом, при >> на PostgreSQL, м ++ дампы:
+# *.dump
+# *.backup
+
+# просто ++ новый "правильный"
+### Python ###
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+
+### Django ###
+/staticfiles/
+/mediafiles/
+*.log
+/logs/
+
+### Environment & Secrets ###
+.env
+.env.local
+*.env.local
+!.env.example
+
+### Database ###
+*.backup
+*.dump
+*.sql
+/pg_backup/
+
+### IDE ###
+.idea/
+.vscode/
+*.swp
